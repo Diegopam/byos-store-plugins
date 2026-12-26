@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel": "plugins",
-  "updated_at": "2026-11-26T01:40:48Z",
+  "updated_at": "2026-12-26T13:38:28Z",
   "apps": [
     {
       "id": "by-capture-hub",
@@ -354,6 +354,52 @@
         "ui.toast"
       ],
       "download_url": "https://raw.githubusercontent.com/Diegopam/byos-store-plugins/main/packages/by-dock-lens.byt"
+    },
+    {
+      "id": "by-dock-spacer",
+      "title": "Espacador na Dock",
+      "version": "1.0.0",
+      "kind": "plugin",
+      "slot": "dockbar",
+      "icon": "icons/by-dock-spacer.svg",
+      "min_byos_version": "2026.12.1",
+      "max_byos_version": null,
+      "author": "byOS Project",
+      "publisher_github": "Diegopam",
+      "category": "Plugins",
+      "summary": "Espacador ajustavel para organizar icones na Dockbar e Barra Total (Vazio, Linha ou Ponto)",
+      "format": "BYOSPKG2",
+      "sha256": "448b2c9277c6fcd982e2f1777f08a38b48345461ee08407d9083be7a06b5de19",
+      "size_bytes": 1755,
+      "path": "packages/by-dock-spacer.byt",
+      "permissions": [
+        "fs.read",
+        "fs.write"
+      ],
+      "download_url": "https://raw.githubusercontent.com/Diegopam/byos-store-plugins/main/packages/by-dock-spacer.byt"
+    },
+    {
+      "id": "by-dock-clock",
+      "title": "Relogio Digital",
+      "version": "1.0.0",
+      "kind": "plugin",
+      "slot": "dockbar",
+      "icon": "icons/by-dock-clock.svg",
+      "min_byos_version": "2026.12.1",
+      "max_byos_version": null,
+      "author": "byOS Project",
+      "publisher_github": "Diegopam",
+      "category": "Plugins",
+      "summary": "Relogio digital configuravel na Dockbar (HH:MM, segundos, data embaixo ou ao lado, 12h/24h)",
+      "format": "BYOSPKG2",
+      "sha256": "4b4f47518cc2f0c74b33ac80acd6f0b679ba7d073c9e911450da1750b71714eb",
+      "size_bytes": 2271,
+      "path": "packages/by-dock-clock.byt",
+      "permissions": [
+        "fs.read",
+        "fs.write"
+      ],
+      "download_url": "https://raw.githubusercontent.com/Diegopam/byos-store-plugins/main/packages/by-dock-clock.byt"
     }
   ]
 }

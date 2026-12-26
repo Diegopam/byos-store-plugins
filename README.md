@@ -26,3 +26,5 @@ Repositório público de plugins nativos (`.byt` / `kind: plugin`) para a **bySt
 | `by-dock-color` | Color Studio | `v1.0.0` | `>= 2026.12.1` | `dockbar` | `packages/by-dock-color.byt` (2588 B) |
 | `by-dock-calc` | Calc & Conversor | `v1.0.0` | `>= 2026.12.1` | `dockbar` | `packages/by-dock-calc.byt` (3588 B) |
 | `by-dock-lens` | Lupa & Régua | `v1.0.0` | `>= 2026.12.1` | `dockbar` | `packages/by-dock-lens.byt` (2085 B) |
+| `by-dock-spacer` | Espacador na Dock | `v1.0.0` | `>= 2026.12.1` | `dockbar` | `packages/by-dock-spacer.byt` (1755 B) |
+| `by-dock-clock` | Relogio Digital | `v1.0.0` | `>= 2026.12.1` | `dockbar` | `packages/by-dock-clock.byt` (2271 B) |
